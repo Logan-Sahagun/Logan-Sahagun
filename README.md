@@ -5,9 +5,9 @@ I'm a self-taught tech enthusiast who loves building, breaking, and learning how
 ## What I'm Into
 
 - **Homelab** - Running my own infrastructure with Proxmox, TrueNAS, and Docker
-- **Self-Hosting** - Jellyfin, *arr stack, Nextcloud, and more
-- **Automation** - Making life easier one script at a time
-- **Learning in Public** - Documenting my journey as I go
+- **Self-Hosting** -
+- **Automation** -
+- **Learning in Public** -
 
 ## Current Stack
 
@@ -15,10 +15,7 @@ I'm a self-taught tech enthusiast who loves building, breaking, and learning how
 Proxmox → TrueNAS + Docker VM → 30+ containers
 ```
 
-**Media:** Jellyfin, Sonarr, Radarr, Bazarr
-**Productivity:** Nextcloud, Obsidian
-**Monitoring:** Grafana, Prometheus, Uptime Kuma
-**AI:** Ollama + Open WebUI
+
 
 ## Get in Touch
 
